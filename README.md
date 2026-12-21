@@ -7,6 +7,7 @@
 | ДЗ | Тема | Статус |
 |---|---|---|
 | [ДЗ-1](hw1/) | Свёртки, обучение глубоких сетей, adversarial robustness | ✅ сдано, основная часть + бонусы 7.1–7.5 |
+| [ДЗ-4](hw4/) | VAE с авторегрессионным декодером, Tiny Shakespeare | Основная часть и бонусы 6.1–6.2 |
 
 ## Структура
 
@@ -16,6 +17,9 @@
 │   ├── hw1.ipynb      # ноутбук с решением и outputs финального прогона
 │   ├── artifacts/     # metrics.json и checkpoints моделей
 │   └── assets/        # графики для README
+├── hw4/
+│   ├── hw4_nlp.ipynb  # символьная генерация текста
+│   └── artifacts/     # метрики и примеры продолжений
 └── requirements.txt
 ```
 
@@ -26,4 +30,6 @@ python -m pip install -r requirements.txt
 jupyter notebook hw1/hw1.ipynb
 ```
 
-Датасеты (CIFAR-10, FashionMNIST) скачиваются автоматически в `./data` при первом запуске. Для разделов с обучением нужен GPU, финальные прогоны делались в Google Colab на Tesla T4.
+Для ДЗ-1 датасеты CIFAR-10 и FashionMNIST скачиваются в `./data` при первом запуске. Финальный прогон выполнен в Google Colab на Tesla T4.
+
+Для ДЗ-4 откройте [ноутбук](hw4/hw4_nlp.ipynb) из каталога `hw4/`. Tiny Shakespeare скачивается при первом запуске. Подойдут CPU или GPU.
